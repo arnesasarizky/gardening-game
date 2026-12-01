@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>TUMBUH — Kebun Empat Musim</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #2e4a2e;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  #wrap {
+    width: 1280px;
+    margin: 0 auto;
+    padding: 12px 0 24px;
+  }
+  #game {
+    display: block;
+    width: 1280px;
+    height: 800px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.45);
+    cursor: pointer;
+    background: #bfe3ff;
+  }
+  #help {
+    color: #eaf7e2;
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 12px 4px 0;
+  }
+  #help b { color: #ffd23f; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <p id="help">🌱 <b>TUMBUH — Kebun Empat Musim.</b> Klik bedeng untuk menanam benih, siram dengan kaleng, panen saat matang, jual untuk koin. Tanaman kesayangan musimnya memberi hasil ×2. Tombol: <b>1–7</b> benih · <b>W</b> siram · <b>H</b> panen · <b>C</b> kompos · <b>E</b> isi air · <b>B</b> toko · <b>V</b> jual · <b>Spasi</b> akhiri hari · <b>P</b> jeda · <b>R</b> mulai ulang.</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
